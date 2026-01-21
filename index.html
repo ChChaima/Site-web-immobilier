@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFURNISH - Mobilier Moderne & Élégant</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts: Syne pour les titres, Inter pour le corps -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Banner -->
+    <div class="top-banner text-center py-2">
+        Get 30% off your first order! Use code: WELCOME20
+    </div>
+
+    <!-- Header + Navbar -->
+    <header class="sticky-top bg-white main-header">
+        <nav class="navbar navbar-expand-lg container py-3">
+            <a class="navbar-brand fw-bold fs-4" href="#">INFURNISH</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#categories">Shop by Room</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#produits">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-icons d-flex gap-3 align-items-center">
+                    <a href="#commandes" class="text-dark position-relative">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" stroke-width="2" stroke-linecap="round"/></svg>
+                        <span id="cartCount" class="badge rounded-pill bg-dark position-absolute top-0 start-100 translate-middle" style="font-size: 0.6rem;">0</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section position-relative overflow-hidden">
+            <div class="container">
+                <div class="row align-items-center min-vh-75 py-5">
+                    <div class="col-lg-7">
+                        <h1 class="display-1 fw-extra-bold mb-4">New Collections Have Arrived</h1>
+                        <p class="lead mb-5 text-secondary">Explore limited-designed furniture for your personal space — now with up to 30% off.</p>
+                        <a href="#produits" class="btn btn-primary-infurnish btn-lg px-5 py-3">Explore the Collection</a>
+                    </div>
+                    <div class="col-lg-5 mt-5 mt-lg-0">
+                        <div class="hero-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=80" alt="Hero Furniture" class="img-fluid rounded-4 shadow-lg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <!-- Explore by Room (Categories) -->
+<section id="categories" class="py-5 bg-light-infurnish">
+    <div class="container py-5">
+        <div class="d-flex justify-content-between align-items-end mb-5">
+            <div>
+                <h2 class="section-title">Explore by Room</h2>
+                <p class="text-secondary">Find the perfect furniture for every corner of your home.</p>
+            </div>
+            <a href="#produits" class="text-dark fw-bold text-decoration-none border-bottom border-dark pb-1">View All Products</a>
+        </div>
+        <div class="row g-4">
+            <!-- Living Room → filtre sur Chairs -->
+            <div class="col-md-4">
+                <a href="#produits" class="text-decoration-none" data-filter="Chairs">
+                    <div class="category-card cursor-pointer">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80" alt="Living Room">
+                        <div class="category-info">
+                            <h3>Living Room</h3>
+                            <p>Relax and entertain with plush sofas.</p>
+                            <span class="arrow-link">Browse Category →</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Bedroom → filtre sur Storage -->
+            <div class="col-md-4">
+                <a href="#produits" class="text-decoration-none" data-filter="Storage">
+                    <div class="category-card cursor-pointer">
+                        <img src="https://www.thespruce.com/thmb/ercyUzkNihNJGN9yIfD_y___t_g=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/cozy-bedroom-ideas-5078657-hero-2763eb67d1f0404e9ab8eb7280553e8e.jpg" alt="Bedroom">
+                        <div class="category-info">
+                            <h3>Bedroom</h3>
+                            <p>Build your sanctuary with cozy beds.</p>
+                            <span class="arrow-link">Browse Category →</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Dining & Kitchen → filtre sur Tables -->
+            <div class="col-md-4">
+                <a href="#produits" class="text-decoration-none" data-filter="Tables">
+                    <div class="category-card cursor-pointer">
+                        <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=600&q=80" alt="Dining & Kitchen">
+                        <div class="category-info">
+                            <h3>Dining & Kitchen</h3>
+                            <p>Gather in style with sturdy dining sets.</p>
+                            <span class="arrow-link">Browse Category →</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Shop Section -->
+<section id="produits" class="py-5">
+    <div class="container py-5">
+
+        <div class="row mb-5">
+            <div class="col-md-6">
+                <h2 class="section-title">Latest Looks for Your Living Space</h2>
+            </div>
+            <div class="col-md-6 d-flex justify-content-md-end align-items-center gap-3">
+                <div class="filter-wrapper">
+                    <select class="form-select border-0 bg-light-infurnish px-4 py-2 rounded-pill" id="categoryFilter">
+                        <option value="all">All Items</option>
+                        <option value="Chairs">Chairs</option>
+                        <option value="Tables">Tables</option>
+                        <option value="Storage">Storage</option>
+                        <option value="Lighting">Lighting</option>
+                    </select>
+                </div>
+                <div class="btn-group-infurnish">
+                    <button class="btn active" id="gridViewBtn">Grid</button>
+                    <button class="btn" id="listViewBtn">List</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4" id="productContainer">
+
+            <!-- Chairs -->
+            <div class="col-md-3 product-item" data-category="Chairs">
+                <div class="product-card-infurnish">
+                    <div class="img-container">
+                        <img src="https://www.yankodesign.com/images/design_news/2023/10/havana-lounge-chair/havana_lounge_chair_yanko_design_02.jpg" alt="Cozy art deco lounge chair">
+                        <button class="add-btn add-to-cart" data-name="Elowen Woven Lounge Chair" data-price="189">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 4v16m8-8H4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h4 class="product-name">Elowen Woven Lounge Chair</h4>
+                        <p class="product-price">189 DT</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 product-item" data-category="Chairs">
+                <div class="product-card-infurnish">
+                    <div class="img-container">
+                        <img src="https://www.thespruce.com/thmb/cxRD5Bp7AZojQolr3dJdJpvEWk8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/SPR-types-of-living-room-chairs-5521621-08-500d8e607e9c4ca89fd956f86267d157.jpg" alt="Comfortable living room armchair">
+                        <button class="add-btn add-to-cart" data-name="Nordic Velvet Armchair" data-price="245">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 4v16m8-8H4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h4 class="product-name">Nordic Velvet Armchair</h4>
+                        <p class="product-price">245 DT</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 product-item" data-category="Chairs">
+                <div class="product-card-infurnish">
+                    <div class="img-container">
+                        <img src="https://m.media-amazon.com/images/I/71NBRMzOhoL._AC_UF894,1000_QL80_.jpg" alt="Oversized chenille comfy armchair">
+                        <button class="add-btn add-to-cart" data-name="Minimalist Bar Stool" data-price="115">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 4v16m8-8H4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h4 class="product-name">Minimalist Bar Stool</h4>
+                        <p class="product-price">115 DT</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tables -->
+            <div class="col-md-3 product-item" data-category="Tables">
+                <div class="product-card-infurnish">
+                    <div class="img-container">
+                        <img src="https://cdn.mos.cms.futurecdn.net/ffmVngi7eu8HsCqtAsbhpT-1200-80.jpg" alt="Minimalist small dining table">
+                        <button class="add-btn add-to-cart" data-name="Nova Wooden Coffee Table" data-price="279">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 4v16m8-8H4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h4 class="product-name">Nova Wooden Coffee Table</h4>
+                        <p class="product-price">279 DT</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 product-item" data-category="Tables">
+                <div class="product-card-infurnish">
+                    <div class="img-container">
+                        <img src="https://m.media-amazon.com/images/I/91z-8s5jZBL.jpg" alt="Modern Oak Dining Table">
+                        <button class="add-btn add-to-cart" data-name="Oak Dining Table" data-price="599">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 4v16m8-8H4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h4 class="product-name">Oak Dining Table</h4>
+                        <p class="product-price">599 DT</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 product-item" data-category="Tables">
+                <div class="product-card-infurnish">
+                    <div class="img-container">
+                        <img src="https://m.media-amazon.com/images/I/71c7GAJdxQL._AC_UF894,1000_QL80_.jpg" alt="Foldable extendable kitchen table">
+                        <button class="add-btn add-to-cart" data-name="Marble Side Table" data-price="185">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 4v16m8-8H4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h4 class="product-name">Marble Side Table</h4>
+                        <p class="product-price">185 DT</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Storage -->
+            <div class="col-md-3 product-item" data-category="Storage">
+                <div class="product-card-infurnish">
+                    <div class="img-container">
+                        <img src="https://rnb.scene7.com/is/image/roomandboard/bedrmStorage_bookcase_01?size=1600,1600&scl=1" alt="Tall bookcase for bedroom storage">
+                        <button class="add-btn add-to-cart" data-name="Sagebrook 6-Drawer Dresser" data-price="395">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 4v16m8-8H4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h4 class="product-name">Sagebrook 6-Drawer Dresser</h4>
+                        <p class="product-price">395 DT</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 product-item" data-category="Storage">
+                <div class="product-card-infurnish">
+                    <div class="img-container">
+                        <img src="https://m.media-amazon.com/images/S/aplus-media-library-service-media/07c19d3e-71b9-4fe9-a080-c1c931957ac3.__CR0,0,600,450_PT0_SX600_V1___.jpg" alt="Tall bedroom dresser with drawers">
+                        <button class="add-btn add-to-cart" data-name="Minimalist Bookshelf" data-price="220">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 4v16m8-8H4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h4 class="product-name">Minimalist Bookshelf</h4>
+                        <p class="product-price">220 DT</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 product-item" data-category="Storage">
+                <div class="product-card-infurnish">
+                    <div class="img-container">
+                        <img src="https://i5.walmartimages.com/seo/Enyopro-3-Door-Wardrobe-LED-Lighting-3-Drawers-Double-Hanging-Space-Bedroom-Modern-Armoire-Closet-Storage-Cabinet-Gold-Handles-White_63c6afae-f03c-443f-92cb-6a482ed90f0c.1e9b90adbfcc8f283d8a7fcb77ba5e74.jpeg" alt="Bedroom armoire with LED and drawers">
+                        <button class="add-btn add-to-cart" data-name="Modern TV Stand" data-price="310">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 4v16m8-8H4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h4 class="product-name">Modern TV Stand</h4>
+                        <p class="product-price">310 DT</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lighting -->
+            <div class="col-md-3 product-item" data-category="Lighting">
+                <div class="product-card-infurnish">
+                    <div class="img-container">
+                        <img src="https://dam.thdstatic.com/content/production/DpfSoN7vXpoNmNWpy9p74w/YXPgDaxwvopCF0_mR0loEw/Original%20file/types-of-lamps-for-the-living-room-and-more-section-1.jpg" alt="Various living room lamps styles">
+                        <button class="add-btn add-to-cart" data-name="Juno Rattan Pendant Lamp" data-price="98">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 4v16m8-8H4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h4 class="product-name">Juno Rattan Pendant Lamp</h4>
+                        <p class="product-price">98 DT</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 product-item" data-category="Lighting">
+                <div class="product-card-infurnish">
+                    <div class="img-container">
+                        <img src="https://dam.thdstatic.com/content/production/xyw3BTHHFaE4OxC17bb1zQ/Gzq-3VfhIkM2zDDJHFlnPg/Original%20file/types-of-lamps-for-the-living-room-and-more-section-4.jpg" alt="Living room floor and table lamps">
+                        <button class="add-btn add-to-cart" data-name="Modern Floor Lamp" data-price="145">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 4v16m8-8H4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h4 class="product-name">Modern Floor Lamp</h4>
+                        <p class="product-price">145 DT</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3 product-item" data-category="Lighting">
+                <div class="product-card-infurnish">
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=500&q=80" alt="Industrial Desk Lamp">
+                        <button class="add-btn add-to-cart" data-name="Industrial Desk Lamp" data-price="75">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 4v16m8-8H4" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-details mt-3">
+                        <h4 class="product-name">Industrial Desk Lamp</h4>
+                        <p class="product-price">75 DT</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+            <button id="viewAllBtn" class="btn btn-outline-dark px-5 py-3 rounded-pill">
+                View All Products
+            </button>
+        </div>
+
+    </div>
+</section>
+
+
+        <!-- Cart Section -->
+        <section id="commandes" class="py-5 bg-light-infurnish">
+            <div class="container py-5">
+                <h2 class="section-title mb-5">Your Shopping Bag</h2>
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="bg-white p-4 rounded-4 shadow-sm">
+                            <div class="table-responsive">
+                                <table class="table align-middle">
+                                    <thead>
+                                        <tr class="text-secondary small text-uppercase">
+                                            <th>Product</th>
+                                            <th>Price</th>
+                                            <th>Quantity</th>
+                                            <th>Total</th>
+                                            <th></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="cartTableBody">
+                                        <tr>
+                                            <td colspan="5" class="text-center py-5 text-muted">Your bag is empty</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 mt-4 mt-lg-0">
+                        <div class="bg-white p-4 rounded-4 shadow-sm">
+                            <h4 class="fw-bold mb-4">Order Summary</h4>
+                            <div class="d-flex justify-content-between mb-3">
+                                <span>Subtotal</span>
+                                <span id="cartSubtotal">0.00DT</span>
+                            </div>
+                            <div class="d-flex justify-content-between mb-3">
+                                <span>Shipping</span>
+                                <span class="text-success">Free</span>
+                            </div>
+                            <hr>
+                            <div class="d-flex justify-content-between mb-4 fw-bold fs-5">
+                                <span>Total</span>
+                                <span id="cartTotal">0.00DT</span>
+                            </div>
+<button class="btn btn-primary-infurnish w-100 py-3"
+        data-bs-toggle="collapse"
+        data-bs-target="#paymentSection">
+    Checkout Now
+</button>
+                        </div>
+                    </div>
+                    <div class="collapse mt-4" id="paymentSection">
+  <div class="card card-body rounded-4">
+    <h5 class="fw-bold mb-3">Payment Details</h5>
+    <input class="form-control mb-2" placeholder="Card Number">
+    <input class="form-control mb-2" placeholder="Expiry Date">
+    <input class="form-control mb-3" placeholder="CVV">
+<a href="#paymentSuccess" class="btn btn-dark w-100 rounded-pill">
+    Pay Now
+</a>
+  </div>
+  <div id="paymentSuccess" class="alert alert-success text-center mt-4 payment-msg">
+    Payment successful! Thank you for your order.
+</div>
+
+</div>
+
+                </div>
+            </div>
+        </section>
+<!-- Customer Testimonials Section -->
+<section class="py-5 bg-light-infurnish">
+    <div class="container py-5">
+        <h2 class="section-title text-center mb-5">What Our Customers Say</h2>
+        <div class="row g-5 justify-content-center">
+            <!-- Testimonial 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="text-center">
+                    <img src="https://www.shutterstock.com/image-photo/authentic-professional-head-shot-portrait-260nw-2592332229.jpg" 
+                         alt="Diego Montegro" 
+                         class="rounded-circle mb-4" 
+                         style="width: 120px; height: 120px; object-fit: cover; border: 4px solid var(--white); box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                    <p class="text-secondary mb-4 lead">
+                        "From delivery to setup, the entire experience was smooth. The quality is unmatched and the design fits perfectly with my minimalist aesthetic."
+                    </p>
+                    <h5 class="fw-bold mb-1">Sonia Ben Salah</h5>
+<p class="text-secondary small">Tunis, Tunisia</p>
+
+                </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="text-center">
+                    <img src="https://www.shutterstock.com/image-photo/happy-beautiful-head-shot-portrait-260nw-2595657701.jpg" 
+                         alt="Hannah Patel" 
+                         class="rounded-circle mb-4" 
+                         style="width: 120px; height: 120px; object-fit: cover; border: 4px solid var(--white); box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                    <p class="text-secondary mb-4 lead">
+                        "I love how everything blends so seamlessly in my apartment. Not only beautiful but incredibly comfortable — exactly what I was looking for."
+                    </p>
+                    <h5 class="fw-bold mb-1">Meriem Trabelsi</h5>
+<p class="text-secondary small">Sfax, Tunisia</p>
+
+                </div>
+            </div>
+
+            <!-- Testimonial 3 (bonus) -->
+            <div class="col-lg-4 col-md-6">
+                <div class="text-center">
+                    <img src="https://www.shutterstock.com/image-photo/happy-beautiful-head-shot-portrait-260nw-2680658769.jpg" 
+                         alt="Alex Rivera" 
+                         class="rounded-circle mb-4" 
+                         style="width: 120px; height: 120px; object-fit: cover; border: 4px solid var(--white); box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                    <p class="text-secondary mb-4 lead">
+                        "The attention to detail is incredible. These pieces have completely transformed my living space — modern, durable, and timeless."
+                    </p>
+                    <h5 class="fw-bold mb-1">Nour Karray</h5>
+<p class="text-secondary small">Sousse, Tunisia</p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+       <!-- Contact Section -->
+<section id="contact" class="py-5 bg-light-infurnish">
+    <div class="container py-5">
+        <div class="row g-5 align-items-center">
+            <!-- Image à gauche -->
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1000&q=80" 
+                     alt="Cozy living room with furniture and plants" 
+                     class="img-fluid rounded-4 shadow-lg">
+            </div>
+
+            <!-- Formulaire à droite -->
+            <div class="col-lg-6">
+                <h2 class="section-title mb-4">We're Here to Help – Let's Talk Furniture</h2>
+                
+                <form id="contactForm">
+                    <div class="mb-4">
+                        <label for="contactName" class="form-label fw-medium">Name</label>
+                        <input type="text" 
+                               class="form-control form-control-lg border-0 border-bottom rounded-0 px-0" 
+                               id="contactName" 
+                               placeholder="Full Name" 
+                               required>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="contactEmail" class="form-label fw-medium">Email</label>
+                        <input type="email" 
+                               class="form-control form-control-lg border-0 border-bottom rounded-0 px-0" 
+                               id="contactEmail" 
+                               placeholder="example@email.com" 
+                               required>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="contactMessage" class="form-label fw-medium">Message</label>
+                        <textarea class="form-control form-control-lg border-0 border-bottom rounded-0 px-0" 
+                                  id="contactMessage" 
+                                  rows="5" 
+                                  placeholder="Type your message here..." 
+                                  required></textarea>
+                    </div>
+
+                    <a href="#contactSuccess" 
+   class="btn btn-dark btn-lg px-5 py-3 rounded-pill fw-bold">
+    Send Message
+</a>
+<div id="contactSuccess" class="alert alert-success text-center mt-4 contact-msg">
+    Thank you! Your message has been sent successfully.
+</div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="contact" class="py-5">
+    <div class="container py-5">
+        <div class="newsletter-box p-5 rounded-5 text-center text-white">
+            <h2 class="display-5 fw-bold mb-3">Ready for a Room Redesign?</h2>
+            <p class="mb-5 opacity-75">Join our newsletter for style tips, new arrivals, and exclusive offers.</p>
+
+            <!-- FORM -->
+            <form action="#thanks" class="d-flex flex-column flex-md-row gap-3 justify-content-center max-w-600 mx-auto">
+                <input type="email"
+                       class="form-control form-control-lg rounded-pill px-4 email-input"
+                       placeholder="Enter your email address"
+                       required>
+
+                <button type="submit"
+                        class="btn btn-light btn-lg rounded-pill px-5 fw-bold">
+                    Subscribe
+                </button>
+            </form>
+
+            <!-- MESSAGE CACHÉ -->
+            <div id="thanks" class="thank-message mt-4">
+                Thank you for subscribing! We’ll keep you updated.
+            </div>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-top py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-4">
+                    <h3 class="fw-bold mb-4">INFURNISH</h3>
+                    <p class="text-secondary">Elevating your living spaces with thoughtfully designed furniture that blends comfort and modern aesthetics.</p>
+                    <div class="social-links d-flex gap-3 mt-4">
+                        <a href="https://www.instagram.com/meuble_driss/" class="social-icon">IG</a>
+                        <a href="https://www.facebook.com/plusMeuble" class="social-icon">FB</a>
+                        <a href="https://fr.pinterest.com/search/pins/?q=meuble&rs=typed" class="social-icon">PN</a>
+                    </div>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="fw-bold mb-4">Shop</h6>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="£products"><a href="#" class="text-decoration-none text-secondary">All Products</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Best Sellers</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="fw-bold mb-4">Company</h6>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">About Us</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-secondary">Contact</a></li>
+                    </ul>
+
+               
+
+            </div>
+            <div class="col-md-4">
+    <h6 class="fw-bold mb-4">Visit Our Showroom</h6>
+    <p class="text-secondary">
+        45 Avenue Habib Bourguiba, Tunis 1000<br>
+        Mon - Sat: 9am - 7pm
+    </p>
+</div>
+
+            <hr class="my-5">
+            <div class="d-flex flex-column flex-md-row justify-content-between text-secondary small">
+                <p>&copy; 2025 INFURNISH. All rights reserved.</p>
+                <div class="d-flex gap-4">
+                    <a href="#" class="text-decoration-none text-secondary">Privacy Policy</a>
+                    <a href="#" class="text-decoration-none text-secondary">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
